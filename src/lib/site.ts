@@ -66,7 +66,7 @@ export const site = {
   },
   educationNote: "Full copies of the report, essay and dissertation are available to",
   intro: [
-    "I've learned to look at a business from two sides. My degree in Accounting & Management at the University of Bath (2:1) taught me how to analyse a business: read its accounts, test its strategy and compare it with its competitors. My professional experience taught me what sits behind the accounts: the everyday costs, pressures and trade-offs that shape real decisions. Having learned both, I can see what the numbers say and ask the right questions about what's driving them.",
+    "I've learned to look at a business from two sides. My degree in Accounting & Management at the University of Bath (2:1) taught me how to analyse a business: read its accounts, test its strategy and compare it with its competitors. My professional experience taught me what sits behind the accounts: the everyday costs, pressures and trade-offs that shape real decisions. Having learned both, I can see what the numbers say, and then ask the right questions about what's driving them.",
     "I'm at my best in the detail, whether that's company research, due diligence or root-cause analysis. I take the time to understand each task properly before turning my findings into a clear recommendation which I can defend. I always welcome feedback, and use it to make each piece of work stronger than the last.",
     "Simply put, I want to know how a business makes its money, and how it could make more. That's why I'm looking to build a career in consultancy or equity, and I'd love to develop this interest further at a company like yours. If you think I'd be a good fit, please get in touch.",
   ],
