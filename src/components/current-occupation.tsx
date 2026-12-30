@@ -7,7 +7,7 @@ export function CurrentOccupation() {
   return (
     <div className="grid grid-cols-1 gap-4 md:grid-cols-4">
       <InkBox className="flex flex-col gap-4 p-6 md:col-span-4 md:p-7">
-        <h3 className="text-base leading-snug font-semibold md:text-lg">
+        <h3 className="text-[1.5rem] leading-snug font-semibold md:text-[1.6875rem]">
           {occupation.heading}
         </h3>
         <p className="text-sm leading-relaxed md:text-[0.95rem]">
