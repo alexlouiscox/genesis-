@@ -71,8 +71,8 @@ export const site = {
     "Simply put, I want to know how a business makes its money, and how it could make more. That's why I'm looking to build a career in consultancy or equity, and I'd love to develop this interest further at a company like yours. If you think I'd be a good fit, please get in touch.",
   ],
   occupation: {
-    title: "Estates Assistant",
-    line: "The Old Truman Brewery, London | Nov 2026 – Present",
+    heading:
+      "The Old Truman Brewery | Estates Assistant | London, Shoreditch | November 2026 – Present",
     summary:
       "Managing agent for a portfolio of 34 residential properties, covering tenant relations, maintenance and lettings.",
     bullets: [
