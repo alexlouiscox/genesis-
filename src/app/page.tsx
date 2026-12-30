@@ -1,4 +1,5 @@
 import { BlockHeading } from "@/components/block-heading";
+import { CurrentOccupation } from "@/components/current-occupation";
 import { Education } from "@/components/education";
 import { Experience } from "@/components/experience";
 import { Hero } from "@/components/hero";
@@ -45,6 +46,15 @@ export default function Home() {
                 style={{ objectPosition: "50% 36%" }}
               />
             </div>
+          </section>
+          <section
+            className="flex flex-col gap-6"
+            aria-labelledby="occupation-heading"
+          >
+            <BlockHeading id="occupation-heading">
+              {site.headings.occupation}
+            </BlockHeading>
+            <CurrentOccupation />
           </section>
           <section
             className="flex flex-col gap-6"

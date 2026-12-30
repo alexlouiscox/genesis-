@@ -59,6 +59,7 @@ export const site = {
   },
   headings: {
     intro: "About me",
+    occupation: "Current Occupation",
     experience: "Professional experience",
     education: "Standout education achievements",
     study: "Self-directed study",
@@ -69,6 +70,34 @@ export const site = {
     "I'm at my best in the detail, whether that's company research, due diligence or root-cause analysis. I take the time to understand each task properly before turning my findings into a clear recommendation which I can defend. I always welcome feedback, and use it to make each piece of work stronger than the last.",
     "Simply put, I want to know how a business makes its money, and how it could make more. That's why I'm looking to build a career in consultancy or equity, and I'd love to develop this interest further at a company like yours. If you think I'd be a good fit, please get in touch.",
   ],
+  occupation: {
+    title: "Estates Assistant",
+    line: "The Old Truman Brewery, London | Nov 2026 – Present",
+    summary:
+      "Managing agent for a portfolio of 34 residential properties, covering tenant relations, maintenance and lettings.",
+    bullets: [
+      {
+        label: "Diagnosis and problem solving:",
+        text: "Investigate property issues, often unfamiliar ones, to establish the root cause, then turn the findings into a clear brief for the internal team or contractors.",
+      },
+      {
+        label: "Prioritisation and project management:",
+        text: "Decide which repairs and improvements take priority, then schedule the work around urgency, tenant access, and the availability of our internal team and contractors.",
+      },
+      {
+        label: "Stakeholder management:",
+        text: "Main point of contact between tenants, landlords and letting agents across all 34 residential properties. Typical work includes resolving tenants' problems, overseeing move-ins and move-outs, and liaising with letting agents and landlords on new lets.",
+      },
+      {
+        label: "Rental valuation:",
+        text: "Carry out occasional rental valuation checks, comparing our properties with similar ones nearby to assess whether our rents are in line with the market.",
+      },
+      {
+        label: "Commercial exposure:",
+        text: "When capacity allows, support the management of larger commercial spaces across the estate.",
+      },
+    ],
+  },
   experience: {
     kinectid: {
       heading:
